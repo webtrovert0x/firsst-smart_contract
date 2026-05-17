@@ -1,0 +1,10 @@
+{
+  "ass1.sol": {
+    "__sources__": {
+      "ass1.sol": {
+        "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.30;\n\ncontract ass1 {\n    string public name ;\n    string public notes = 'Add your note here...';\n    address public owner;\n    \n  \n    constructor(address _deployer, string memory _deployerName ) {\n        owner = _deployer;\n         name = _deployerName;\n    }\n\n  \n    function setNotes (string memory _newNotes) public {\n         notes = _newNotes;\n    } \n}\n",
+        "file": "ass1.sol"
+      }
+    }
+  }
+}
